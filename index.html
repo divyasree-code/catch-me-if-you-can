@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Neon Snake</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="scoreboard">
+            <div class="score-box">
+                <h2>SCORE</h2>
+                <span id="playerScore" class="score">0</span>
+            </div>
+            <div class="title">NEON SNAKE 3D</div>
+            <div class="score-box">
+                <h2>HIGH SCORE</h2>
+                <span id="highScore" class="score">0</span>
+            </div>
+        </header>
+        
+        <div class="board-container">
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="800" height="600"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Overlays -->
+    <div id="startScreen" class="overlay">
+        <h1>NEON SNAKE</h1>
+        <p>Use Arrow Keys or WASD to move.</p>
+        <button id="startBtn" class="btn">START GAME</button>
+    </div>
+    
+    <div id="gameOverScreen" class="overlay hidden">
+        <h1 id="winnerText">CRASHED!</h1>
+        <p class="final-score-text">Final Score: <span id="finalPlayerScore" class="highlight-score">0</span></p>
+        <button id="restartBtn" class="btn">PLAY AGAIN</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
